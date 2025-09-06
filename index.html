@@ -9,409 +9,721 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
+    <!-- Header -->
     <header>
-        <a href="#" class="logo">Gluti<span>sify</span></a>
-        <i class='bx bx-menu' id="menu-icon"></i>
-        <ul class="navbar">
-            <li><a href="#home">Trang Chủ</a></li>
-            <li><a href="#services">Dịch Vụ</a></li>
-            <li><a href="#solutions">Giải Pháp</a></li>
-            <li><a href="#about">Về Chúng Tôi</a></li>
-            <li><a href="#partners">Đối Tác</a></li>
-            <li><a href="#contact">Liên Hệ</a></li>
-        </ul>
+        <div class="header-container">
+            <div class="logo">
+                <a href="#home" data-tab="home">
+                    <span class="logo-text">Gluti</span><span class="logo-accent">sify</span>
+                </a>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home" data-tab="home" class="nav-link active">Trang chủ</a></li>
+                    <li><a href="#about" data-tab="about" class="nav-link">Về chúng tôi</a></li>
+                    <li><a href="#services" data-tab="services" class="nav-link">Dịch vụ</a></li>
+                    <li><a href="#projects" data-tab="projects" class="nav-link">Dự án</a></li>
+                    <li><a href="#news" data-tab="news" class="nav-link">Tin tức</a></li>
+                    <li><a href="#contact" data-tab="contact" class="nav-link">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
     </header>
 
+    <!-- Main Content -->
     <main>
-        <section class="home" id="home">
-            <div class="home-text">
-                <h1>Dẫn Đầu <span>Công Nghệ AI</span> <br> Từ <span>Việt Nam</span></h1>
-                <p>Chúng tôi cung cấp giải pháp outsourcing AI, Machine Learning <br> Big Data tiên tiến, giúp doanh nghiệp toàn cầu tăng tốc chuyển đổi số.</p>
-                <a href="#services" class="btn">Khám Phá Dịch Vụ</a>
+        <!-- Hero Section -->
+        <section id="home" class="hero tab-content active" data-tab-content="home">
+            <div class="hero-video">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&h=1080&fit=crop" alt="AI Technology Background">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <h1>Dẫn Đầu <span class="highlight">Công Nghệ AI</span> <br> Từ <span class="highlight">Việt Nam</span></h1>
+                    <p>Chúng tôi cung cấp giải pháp outsourcing AI, Machine Learning và Big Data tiên tiến, giúp doanh nghiệp toàn cầu tăng tốc chuyển đổi số.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn-primary" data-tab="services">Khám Phá Dịch Vụ</a>
+                        <a href="#contact" class="btn-secondary" data-tab="contact">Liên Hệ Ngay</a>
+                    </div>
+                </div>
             </div>
         </section>
-        <section class="services" id="services">
-            <div class="heading">
-                <span>Dịch Vụ Chuyên Nghiệp</span>
-                <h2>Giải Pháp AI & Big Data Toàn Diện</h2>
-            </div>
 
-            <div class="services-container">
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-brain'></i>
+        <!-- About Section -->
+        <section id="about" class="about tab-content" data-tab-content="about" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Về Glutisify</span>
+                    <h2>Đối Tác Tin Cậy Từ Trái Tim Việt Nam</h2>
+                    <p>Với hơn 8 năm kinh nghiệm trong lĩnh vực outsourcing công nghệ, Glutisify đã giúp 300+ doanh nghiệp trên toàn cầu đạt được mục tiêu chuyển đổi số.</p>
+                </div>
+                
+                <!-- Vision & Mission -->
+                <div class="vision-mission">
+                    <div class="vision-card">
+                        <div class="vision-icon">
+                            <i class='bx bx-target-lock'></i>
+                        </div>
+                        <h3>Tầm Nhìn</h3>
+                        <p>Trở thành đối tác outsourcing AI & Big Data hàng đầu từ Việt Nam, được tin tưởng bởi các doanh nghiệp toàn cầu trong hành trình chuyển đổi số.</p>
                     </div>
-                    <div class="service-content">
+                    <div class="mission-card">
+                        <div class="mission-icon">
+                            <i class='bx bx-rocket'></i>
+                        </div>
+                        <h3>Sứ Mệnh</h3>
+                        <p>Mang đến giải pháp công nghệ tiên tiến, chất lượng cao với chi phí hợp lý, giúp doanh nghiệp tăng tốc đổi mới và cạnh tranh trong thời đại số.</p>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Chuyên Môn AI & Big Data Hàng Đầu</h3>
+                        <p>Đội ngũ 150+ chuyên gia được chứng nhận quốc tế của chúng tôi tại Việt Nam cam kết mang đến những dự án chất lượng cao, đúng tiến độ và vượt trên mong đợi của khách hàng toàn cầu.</p>
+                        
+                        <h4>Giá Trị Cốt Lõi</h4>
+                        <div class="core-values">
+                            <div class="value-item">
+                                <i class='bx bx-shield-check'></i>
+                                <div>
+                                    <h5>Chất Lượng</h5>
+                                    <p>Cam kết chất lượng cao nhất trong mọi dự án</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <i class='bx bx-time'></i>
+                                <div>
+                                    <h5>Đúng Tiến Độ</h5>
+                                    <p>Giao dự án đúng hạn với kế hoạch chi tiết</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <i class='bx bx-group'></i>
+                                <div>
+                                    <h5>Hợp Tác</h5>
+                                    <p>Làm việc chặt chẽ với khách hàng như đối tác</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <i class='bx bx-bulb'></i>
+                                <div>
+                                    <h5>Đổi Mới</h5>
+                                    <p>Luôn cập nhật công nghệ mới nhất</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class='bx bx-check-circle'></i>
+                                <span>300+ Dự án AI hoàn thành</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class='bx bx-check-circle'></i>
+                                <span>150+ Chuyên gia AI & Big Data</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class='bx bx-check-circle'></i>
+                                <span>40+ Khách hàng toàn cầu</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class='bx bx-check-circle'></i>
+                                <span>8+ Năm kinh nghiệm</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn-primary" data-tab="contact">Hợp Tác Cùng Chúng Tôi</a>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop" alt="Đội ngũ Glutisify">
+                    </div>
+                </div>
+
+                <!-- Leadership Team -->
+                <div class="leadership-section">
+                    <div class="section-header">
+                        <h3>Đội Ngũ Lãnh Đạo</h3>
+                        <p>Những người dẫn dắt Glutisify trên hành trình đổi mới công nghệ</p>
+                    </div>
+                    <div class="leadership-slider">
+                        <div class="slider-container">
+                            <div class="slider-track">
+                                <div class="leader-card">
+                                    <div class="leader-image">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="CEO">
+                                    </div>
+                                    <div class="leader-info">
+                                        <h4>Nguyễn Văn An</h4>
+                                        <span class="position">CEO & Founder</span>
+                                        <p>15+ năm kinh nghiệm trong lĩnh vực AI & Machine Learning. Từng làm việc tại Google, Microsoft và các startup công nghệ hàng đầu.</p>
+                                        <div class="leader-social">
+                                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="leader-card">
+                                    <div class="leader-image">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300&h=300&fit=crop&crop=face" alt="CTO">
+                                    </div>
+                                    <div class="leader-info">
+                                        <h4>Trần Thị Bình</h4>
+                                        <span class="position">CTO</span>
+                                        <p>Chuyên gia về Big Data và Cloud Architecture. Có bằng Tiến sĩ từ MIT và 12+ năm kinh nghiệm trong phát triển hệ thống quy mô lớn.</p>
+                                        <div class="leader-social">
+                                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                                            <a href="#"><i class='bx bxl-github'></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="leader-card">
+                                    <div class="leader-image">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="COO">
+                                    </div>
+                                    <div class="leader-info">
+                                        <h4>Lê Minh Cường</h4>
+                                        <span class="position">COO</span>
+                                        <p>Chuyên gia về quản lý dự án và tối ưu hóa quy trình. Có chứng chỉ PMP và 10+ năm kinh nghiệm trong quản lý dự án công nghệ.</p>
+                                        <div class="leader-social">
+                                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                                            <a href="#"><i class='bx bxl-facebook'></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-btn prev-btn">
+                                <i class='bx bx-chevron-left'></i>
+                            </button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                            </div>
+                            <button class="slider-btn next-btn">
+                                <i class='bx bx-chevron-right'></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services tab-content" data-tab-content="services" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Dịch Vụ Chuyên Nghiệp</span>
+                    <h2>Giải Pháp AI & Big Data Toàn Diện</h2>
+                    <p>Các dịch vụ chính mà Glutisify cung cấp cho doanh nghiệp toàn cầu</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-brain'></i>
+                        </div>
                         <h3>Artificial Intelligence Development</h3>
-                        <p>Phát triển các mô hình AI tùy chỉnh, machine learning và deep learning để tối ưu hóa quy trình kinh doanh và tăng cường khả năng cạnh tranh</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
+                        <p>Phát triển các mô hình AI tùy chỉnh, machine learning và deep learning để tối ưu hóa quy trình kinh doanh.</p>
+                        <ul class="service-features">
+                            <li>Machine Learning Models</li>
+                            <li>Deep Learning Solutions</li>
+                            <li>Natural Language Processing</li>
+                            <li>Computer Vision</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-data'></i>
-                    </div>
-                    <div class="service-content">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-data'></i>
+                        </div>
                         <h3>Big Data Analytics</h3>
-                        <p>Phân tích dữ liệu lớn, business intelligence và báo cáo thông minh để đưa ra quyết định kinh doanh dựa trên dữ liệu chính xác</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
+                        <p>Phân tích dữ liệu lớn, business intelligence và báo cáo thông minh để đưa ra quyết định kinh doanh chính xác.</p>
+                        <ul class="service-features">
+                            <li>Data Processing & ETL</li>
+                            <li>Business Intelligence</li>
+                            <li>Predictive Analytics</li>
+                            <li>Real-time Dashboards</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-code-alt'></i>
-                    </div>
-                    <div class="service-content">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-code-alt'></i>
+                        </div>
                         <h3>AI Software Development</h3>
-                        <p>Phát triển ứng dụng web, mobile và hệ thống enterprise tích hợp AI cho các giải pháp kinh doanh thông minh và hiệu quả</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
+                        <p>Phát triển ứng dụng web, mobile và hệ thống enterprise tích hợp AI cho các giải pháp kinh doanh thông minh.</p>
+                        <ul class="service-features">
+                            <li>Web Applications</li>
+                            <li>Mobile Apps</li>
+                            <li>Enterprise Systems</li>
+                            <li>API Development</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-cloud'></i>
-                    </div>
-                    <div class="service-content">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-cloud'></i>
+                        </div>
                         <h3>Cloud AI Infrastructure</h3>
-                        <p>Triển khai và quản lý hạ tầng AI trên cloud, đảm bảo khả năng mở rộng, bảo mật và hiệu suất tối ưu cho các hệ thống AI</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
+                        <p>Triển khai và quản lý hạ tầng AI trên cloud, đảm bảo khả năng mở rộng, bảo mật và hiệu suất tối ưu.</p>
+                        <ul class="service-features">
+                            <li>Cloud Migration</li>
+                            <li>DevOps & CI/CD</li>
+                            <li>Security & Compliance</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-chat'></i>
-                    </div>
-                    <div class="service-content">
-                        <h3>NLP & Chatbot Solutions</h3>
-                        <p>Phát triển chatbot thông minh, xử lý ngôn ngữ tự nhiên và hệ thống hỗ trợ khách hàng tự động 24/7 bằng AI</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
-                    </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-icon">
-                        <i class='bx bx-camera'></i>
-                    </div>
-                    <div class="service-content">
-                        <h3>Computer Vision</h3>
-                        <p>Nhận dạng hình ảnh, xử lý video và các giải pháp thị giác máy tính cho ứng dụng trong y tế, bán lẻ và an ninh</p>
-                        <a href="#contact" class="service-btn">Tìm Hiểu Thêm</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="solutions" id="solutions">
-            <div class="heading">
-                <span>Giải Pháp Theo Ngành</span>
-                <h2>Chuyên Môn Đặc Biệt Cho Từng Lĩnh Vực</h2>
-            </div>
-
-            <div class="solutions-container">
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-health'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Healthcare & Medical</h3>
-                        <p>AI chẩn đoán y khoa, phân tích hình ảnh X-quang, quản lý hồ sơ bệnh nhân thông minh và hệ thống dự đoán sức khỏe</p>
-                    </div>
-                </div>
-
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-store'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>E-commerce & Retail</h3>
-                        <p>Hệ thống gợi ý sản phẩm thông minh, phân tích hành vi khách hàng, tối ưu hóa giá cả và quản lý kho hàng tự động</p>
-                    </div>
-                </div>
-
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-trending-up'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Finance & Banking</h3>
-                        <p>Phát hiện gian lận tự động, đánh giá rủi ro tín dụng, trading algorithms và tư vấn đầu tư thông minh bằng AI</p>
-                    </div>
-                </div>
-
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-car'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Transportation & Logistics</h3>
-                        <p>Tối ưu hóa tuyến đường, dự đoán nhu cầu vận chuyển, quản lý đội xe thông minh và hệ thống theo dõi hàng hóa</p>
-                    </div>
-                </div>
-
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-building'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Manufacturing & Industry</h3>
-                        <p>Bảo trì dự đoán thiết bị, tối ưu hóa quy trình sản xuất, kiểm soát chất lượng tự động và quản lý chuỗi cung ứng</p>
-                    </div>
-                </div>
-
-                <div class="solution-box">
-                    <div class="solution-img">
-                        <i class='bx bx-graduation'></i>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Education & Training</h3>
-                        <p>Hệ thống học tập cá nhân hóa, đánh giá sinh viên tự động, phân tích hiệu quả giảng dạy và nền tảng e-learning thông minh</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="about" id="about">
-            <div class="about-img">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop" alt="Đội ngũ Glutisify">
-            </div>
-
-            <div class="about-text">
-                <span>Về Glutisify</span>
-                <h2>Đối Tác Tin Cậy <br>Từ Trái Tim Việt Nam</h2>
-                <p>Với hơn 8 năm kinh nghiệm trong lĩnh vực outsourcing công nghệ, Glutisify đã giúp 300+ doanh nghiệp trên toàn cầu đạt được mục tiêu chuyển đổi số thông qua các giải pháp AI và Big Data tiên tiến.</p>
-                <p>Đội ngũ 150+ chuyên gia được chứng nhận quốc tế của chúng tôi tại Việt Nam cam kết mang đến những dự án chất lượng cao, đúng tiến độ và vượt trên mong đợi của khách hàng toàn cầu.</p>
-                <a href="#contact" class="btn">Hợp Tác Cùng Chúng Tôi</a>
-            </div>
-        </section>
-        <section class="partners" id="partners">
-            <div class="heading">
-                <span>Được Tin Tưởng Bởi</span>
-                <h2>Đối Tác & Khách Hàng Toàn Cầu</h2>
-            </div>
-
-            <div class="brands-container">
-                <img src="https://i.postimg.cc/JzPtZTpF/Google.png" alt="Google Partner">
-                <img src="https://i.postimg.cc/sxYgXKBw/amazon.png" alt="AWS Partner">
-                <img src="https://i.postimg.cc/GhRpN0NN/netflix.png" alt="Netflix Technology">
-                <img src="https://i.postimg.cc/jSgdLD50/tesla.png" alt="Tesla AI Solutions">
-                <img src="https://i.postimg.cc/hGX4xKzJ/starbucks.png" alt="Starbucks Data Analytics">
-                <img src="https://i.postimg.cc/G3FLv72j/zoom.png" alt="Zoom AI Integration">
-            </div>
-        </section>
-        <section class="newsletter" id="contact">
-            <h2>Subscribe to Newsletter</h2>
-            <div class="news-box">
-                <input type="text" placeholder="Enter your email">
-                <a href="#" class="btn">Subscribe</a>
-        </section>
-        <section class="testimonials" id="testimonials">
-            <div class="heading">
-                <span>Câu Chuyện Thành Công</span>
-                <h2>Khách Hàng Nói Gì Về Chúng Tôi</h2>
-            </div>
-
-            <div class="testimonials-container">
-                <div class="testimonial-box">
-                    <div class="testimonial-content">
-                        <p>Glutisify đã mang đến những giải pháp AI đột phá cho hệ thống banking của chúng tôi. Khả năng chuyên môn và tầm nhìn công nghệ của họ thực sự ấn tượng.</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Trần Minh Khang">
-                        <div class="author-info">
-                            <h4>Trần Minh Khang</h4>
-                            <span>CTO, VietBank Digital</span>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-chat'></i>
                         </div>
+                        <h3>AI Chatbots & NLP</h3>
+                        <p>Phát triển chatbot thông minh và giải pháp xử lý ngôn ngữ tự nhiên để tự động hóa tương tác khách hàng.</p>
+                        <ul class="service-features">
+                            <li>Conversational AI</li>
+                            <li>Voice Recognition</li>
+                            <li>Sentiment Analysis</li>
+                            <li>Multi-language Support</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
-                </div>
-
-                <div class="testimonial-box">
-                    <div class="testimonial-content">
-                        <p>Tỷ lệ chi phí-hiệu quả xuất sắc với kỹ năng kỹ thuật cao. Giao tiếp thuận lợi và không có bất kỳ rào cản ngôn ngữ hay văn hóa nào.</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://cdn2.fptshop.com.vn/unsafe/avatar_anh_gau_truc_cute_chibi_31_1a54b491d3.jpg" alt="Lê Thị Hương">
-                        <div class="author-info">
-                            <h4>Lê Thị Hương</h4>
-                            <span>CEO, TechStart Vietnam</span>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class='bx bx-shield'></i>
                         </div>
+                        <h3>AI Security & Compliance</h3>
+                        <p>Giải pháp bảo mật AI và tuân thủ quy định, đảm bảo an toàn dữ liệu và tuân thủ GDPR, HIPAA.</p>
+                        <ul class="service-features">
+                            <li>Data Protection</li>
+                            <li>Privacy Compliance</li>
+                            <li>Threat Detection</li>
+                            <li>Audit & Monitoring</li>
+                        </ul>
+                        <a href="#contact" class="service-link" data-tab="contact">Tìm hiểu thêm <i class='bx bx-right-arrow-alt'></i></a>
                     </div>
                 </div>
 
-                <div class="testimonial-box">
-                    <div class="testimonial-content">
-                        <p>Tinh thần chủ động và cải tiến liên tục của Glutisify thật sự ấn tượng. Họ không bao giờ chấp nhận hiện trạng và luôn hướng tới giải pháp tốt hơn.</p>
+                <!-- Service Process -->
+                <div class="service-process">
+                    <div class="section-header">
+                        <h3>Quy Trình Làm Việc</h3>
+                        <p>Phương pháp tiếp cận chuyên nghiệp đảm bảo thành công cho mọi dự án</p>
                     </div>
-                    <div class="testimonial-author">
-                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Nguyễn Đức Anh">
-                        <div class="author-info">
-                            <h4>Nguyễn Đức Anh</h4>
-                            <span>Founder, AI Solutions Hub</span>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">01</div>
+                            <div class="step-content">
+                                <h4>Khám Phá & Phân Tích</h4>
+                                <p>Hiểu rõ yêu cầu, phân tích thị trường và đề xuất giải pháp phù hợp</p>
+                            </div>
                         </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-box">
-                    <div class="testimonial-content">
-                        <p>Khả năng thích ứng nhanh và phản hồi kịp thời. Làm việc với Glutisify mang lại lợi thế cạnh tranh rõ rệt cho các dự án AI của chúng tôi.</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Phạm Thị Mai">
-                        <div class="author-info">
-                            <h4>Phạm Thị Mai</h4>
-                            <span>Head of Innovation, RetailTech Pro</span>
+                        <div class="process-step">
+                            <div class="step-number">02</div>
+                            <div class="step-content">
+                                <h4>Thiết Kế & Lập Kế Hoạch</h4>
+                                <p>Thiết kế kiến trúc hệ thống và lập kế hoạch triển khai chi tiết</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">03</div>
+                            <div class="step-content">
+                                <h4>Phát Triển & Tích Hợp</h4>
+                                <p>Phát triển giải pháp theo chuẩn Agile với tích hợp liên tục</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">04</div>
+                            <div class="step-content">
+                                <h4>Kiểm Thử & Triển Khai</h4>
+                                <p>Kiểm thử toàn diện và triển khai hệ thống vào production</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">05</div>
+                            <div class="step-content">
+                                <h4>Hỗ Trợ & Bảo Trì</h4>
+                                <p>Hỗ trợ 24/7 và bảo trì hệ thống để đảm bảo hoạt động tối ưu</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="insights" id="insights">
-            <div class="heading">
-                <span>Kiến Thức & Insights</span>
-                <h2>Tài Nguyên Chuyên Sâu Về AI & Big Data</h2>
-                <p>Khám phá các nghiên cứu trường hợp, white papers và blog chuyên sâu về công nghệ AI</p>
-            </div>
 
-            <div class="insights-container">
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="AI Development Trends">
+        <!-- Projects Section -->
+        <section id="projects" class="projects tab-content" data-tab-content="projects" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Dự Án Tiêu Biểu</span>
+                    <h2>Thành Tựu Nổi Bật Của Chúng Tôi</h2>
+                    <p>Một số dự án AI & Big Data đã được Glutisify thực hiện thành công</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Dự án 1">
+                        </div>
+                        <div class="project-content">
+                            <h3>Hệ thống AI cho Ngân hàng</h3>
+                            <p>Phát triển hệ thống phát hiện gian lận tự động và đánh giá rủi ro tín dụng bằng AI cho ngân hàng lớn tại Singapore.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2024</span>
+                                    <span><i class='bx bx-time'></i> 6 tháng</span>
+                                    <span><i class='bx bx-group'></i> 8 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Machine Learning</span>
+                                <span>Big Data</span>
+                                <span>Fintech</span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="insight-content">
-                        <span class="insight-date">25 Tháng 7, 2025</span>
-                        <h3>Xu Hướng AI 2025: Machine Learning & Deep Learning Cho Doanh Nghiệp Việt Nam</h3>
-                        <p>Phân tích sâu về các xu hướng AI hàng đầu và cách doanh nghiệp Việt Nam có thể tận dụng để tăng cường khả năng cạnh tranh...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&h=250&fit=crop" alt="Dự án 2">
+                        </div>
+                        <div class="project-content">
+                            <h3>Chatbot AI cho E-commerce</h3>
+                            <p>Xây dựng chatbot thông minh hỗ trợ khách hàng 24/7 cho nền tảng thương mại điện tử với khả năng xử lý đa ngôn ngữ.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2024</span>
+                                    <span><i class='bx bx-time'></i> 4 tháng</span>
+                                    <span><i class='bx bx-group'></i> 5 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>NLP</span>
+                                <span>Chatbot</span>
+                                <span>E-commerce</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="Dự án 3">
+                        </div>
+                        <div class="project-content">
+                            <h3>Computer Vision cho Y tế</h3>
+                            <p>Hệ thống nhận dạng hình ảnh y khoa và hỗ trợ chẩn đoán bệnh bằng AI cho bệnh viện tại Hà Nội.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2023</span>
+                                    <span><i class='bx bx-time'></i> 8 tháng</span>
+                                    <span><i class='bx bx-group'></i> 10 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Computer Vision</span>
+                                <span>Healthcare</span>
+                                <span>Deep Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=250&fit=crop" alt="Dự án 4">
+                        </div>
+                        <div class="project-content">
+                            <h3>Hệ thống Quản lý Kho thông minh</h3>
+                            <p>Phát triển hệ thống quản lý kho tự động với AI và IoT cho công ty logistics lớn tại Việt Nam.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2023</span>
+                                    <span><i class='bx bx-time'></i> 7 tháng</span>
+                                    <span><i class='bx bx-group'></i> 12 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>IoT</span>
+                                <span>Logistics</span>
+                                <span>Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Dự án 5">
+                        </div>
+                        <div class="project-content">
+                            <h3>Nền tảng EdTech AI</h3>
+                            <p>Xây dựng nền tảng giáo dục trực tuyến tích hợp AI để cá nhân hóa trải nghiệm học tập cho học sinh.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2023</span>
+                                    <span><i class='bx bx-time'></i> 5 tháng</span>
+                                    <span><i class='bx bx-group'></i> 6 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>EdTech</span>
+                                <span>Personalization</span>
+                                <span>AI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&h=250&fit=crop" alt="Dự án 6">
+                        </div>
+                        <div class="project-content">
+                            <h3>Hệ thống Phân tích Marketing</h3>
+                            <p>Phát triển hệ thống phân tích dữ liệu marketing và dự đoán xu hướng cho công ty FMCG.</p>
+                            <div class="project-details">
+                                <div class="project-info">
+                                    <span><i class='bx bx-calendar'></i> 2023</span>
+                                    <span><i class='bx bx-time'></i> 6 tháng</span>
+                                    <span><i class='bx bx-group'></i> 7 thành viên</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Analytics</span>
+                                <span>Marketing</span>
+                                <span>Predictive</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Big Data Analytics">
-                    </div>
-                    <div class="insight-content">
-                        <span class="insight-date">20 Tháng 7, 2025</span>
-                        <h3>Big Data Analytics: Hướng Dẫn Triển Khai Cho Doanh Nghiệp Vừa & Nhỏ</h3>
-                        <p>Cách thức triển khai hiệu quả các giải pháp Big Data Analytics với ngân sách hợp lý cho SME tại Việt Nam...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
-                    </div>
-                </div>
-
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&h=250&fit=crop" alt="AI Automation">
-                    </div>
-                    <div class="insight-content">
-                        <span class="insight-date">15 Tháng 7, 2025</span>
-                        <h3>Tự Động Hóa Quy Trình Kinh Doanh Với AI: Case Study Từ Việt Nam</h3>
-                        <p>Nghiên cứu trường hợp thực tế về việc áp dụng AI để tự động hóa quy trình và tăng hiệu quả kinh doanh...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
-                    </div>
-                </div>
-
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="AI Security">
-                    </div>
-                    <div class="insight-content">
-                        <span class="insight-date">10 Tháng 7, 2025</span>
-                        <h3>Bảo Mật AI: Thách Thức & Giải Pháp Cho Doanh Nghiệp Hiện Đại</h3>
-                        <p>Tổng quan về các thách thức bảo mật trong việc triển khai AI và cách thức đảm bảo an toàn dữ liệu...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
-                    </div>
-                </div>
-
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=250&fit=crop" alt="AI ROI">
-                    </div>
-                    <div class="insight-content">
-                        <span class="insight-date">5 Tháng 7, 2025</span>
-                        <h3>Đo Lường ROI Từ Đầu Tư AI: Metrics & KPIs Quan Trọng</h3>
-                        <p>Hướng dẫn chi tiết về cách đo lường và đánh giá hiệu quả đầu tư (ROI) từ các dự án AI trong doanh nghiệp...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
-                    </div>
-                </div>
-
-                <div class="insight-box">
-                    <div class="insight-image">
-                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=250&fit=crop" alt="AI Future">
-                    </div>
-                    <div class="insight-content">
-                        <span class="insight-date">1 Tháng 7, 2025</span>
-                        <h3>Tương Lai Của AI Tại Việt Nam: Cơ Hội & Thách Thức 2025-2030</h3>
-                        <p>Dự báo về sự phát triển của AI tại Việt Nam và các cơ hội đầu tư trong thập kỷ tới...</p>
-                        <a href="#" class="insight-link">Đọc Thêm</a>
+                <!-- Project Statistics -->
+                <div class="project-stats">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">300+</div>
+                            <div class="stat-label">Dự án hoàn thành</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Khách hàng hài lòng</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">40+</div>
+                            <div class="stat-label">Quốc gia phục vụ</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Hỗ trợ kỹ thuật</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="contact" id="contact">
-            <!-- <h2>Sẵn Sàng Bắt Đầu Dự Án AI Của Bạn?</h2>
-            <p>Hãy thảo luận về cách chúng tôi có thể giúp chuyển đổi doanh nghiệp của bạn với AI & Big Data</p> -->
-            <div class="contact-options">
-                <div class="contact-box">
-                    <i class='bx bx-phone'></i>
-                    <h3>Gọi Cho Chúng Tôi</h3>
-                    <p>+84 (028) 1234-5678</p>
+
+        <!-- News Section -->
+        <section id="news" class="news tab-content" data-tab-content="news" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Tin Tức & Insights</span>
+                    <h2>Cập Nhật Xu Hướng AI & Big Data</h2>
+                    <p>Khám phá những tin tức mới nhất về công nghệ AI và hoạt động của Glutisify</p>
                 </div>
-                <div class="contact-box">
-                    <i class='bx bx-envelope'></i>
-                    <h3>Email</h3>
-                    <p>hello@glutisify.vn</p>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="Tin tức 1">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">25 Tháng 7, 2025</div>
+                            <h3>Xu Hướng AI 2025: Machine Learning & Deep Learning</h3>
+                            <p>Phân tích sâu về các xu hướng AI hàng đầu và cách doanh nghiệp Việt Nam có thể tận dụng để tăng cường khả năng cạnh tranh.</p>
+                            <div class="news-category">Technology</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Tin tức 2">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">20 Tháng 7, 2025</div>
+                            <h3>Big Data Analytics: Hướng Dẫn Triển Khai</h3>
+                            <p>Cách thức triển khai hiệu quả các giải pháp Big Data Analytics với ngân sách hợp lý cho SME tại Việt Nam.</p>
+                            <div class="news-category">Analytics</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&h=250&fit=crop" alt="Tin tức 3">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">15 Tháng 7, 2025</div>
+                            <h3>Tự Động Hóa Quy Trình Kinh Doanh Với AI</h3>
+                            <p>Nghiên cứu trường hợp thực tế về việc áp dụng AI để tự động hóa quy trình và tăng hiệu quả kinh doanh.</p>
+                            <div class="news-category">Business</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="Tin tức 4">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">10 Tháng 7, 2025</div>
+                            <h3>AI trong Healthcare: Cơ Hội và Thách Thức</h3>
+                            <p>Khám phá tiềm năng của AI trong lĩnh vực y tế và những thách thức cần vượt qua để áp dụng thành công.</p>
+                            <div class="news-category">Healthcare</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=250&fit=crop" alt="Tin tức 5">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">05 Tháng 7, 2025</div>
+                            <h3>Glutisify Mở Rộng Dịch Vụ Tại Đông Nam Á</h3>
+                            <p>Thông báo về việc mở rộng dịch vụ và thành lập chi nhánh mới tại Singapore và Malaysia.</p>
+                            <div class="news-category">Company</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="Tin tức 6">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date">01 Tháng 7, 2025</div>
+                            <h3>Bảo Mật Thông Tin Trong Thời Đại AI</h3>
+                            <p>Những giải pháp bảo mật thông tin hiệu quả cho doanh nghiệp trong thời đại công nghệ AI phát triển.</p>
+                            <div class="news-category">Security</div>
+                            <a href="#" class="read-more">Đọc thêm <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
                 </div>
-                <div class="contact-box">
-                    <i class='bx bx-chat'></i>
-                    <h3>Chat Trực Tuyến</h3>
-                    <p>Hỗ trợ 24/7</p>
+
+                <!-- Newsletter Subscription -->
+                <div class="newsletter-section">
+                    <div class="newsletter-content">
+                        <h3>Đăng Ký Nhận Tin Tức</h3>
+                        <p>Nhận những tin tức mới nhất về AI, Big Data và cập nhật từ Glutisify</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Nhập email của bạn" required>
+                            <button type="submit" class="btn-primary">Đăng Ký</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact tab-content" data-tab-content="contact" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Liên Hệ</span>
+                    <h2>Sẵn Sàng Bắt Đầu Dự Án AI Của Bạn?</h2>
+                    <p>Hãy thảo luận về cách chúng tôi có thể giúp chuyển đổi doanh nghiệp của bạn với AI & Big Data</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class='bx bx-map'></i>
+                            <div>
+                                <h4>Địa chỉ</h4>
+                                <p>12 Chính Kinh, Thanh Xuân, Hà Nội</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class='bx bx-phone'></i>
+                            <div>
+                                <h4>Điện thoại</h4>
+                                <p>+84 827590543</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class='bx bx-envelope'></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@glutisify.vn</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class='bx bx-globe'></i>
+                            <div>
+                                <h4>Website</h4>
+                                <p>www.glutisify.vn</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Họ và tên" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Số điện thoại">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Nội dung tin nhắn" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Gửi tin nhắn</button>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <section class="footer" id="footer">
-        <div class="footer-box">
-            <h2>Gluti<span>sify</span></h2>
-            <p>Chuyển đổi doanh nghiệp thông qua các giải pháp outsourcing AI & Big Data thông minh từ Việt Nam.</p>
-            <div class="social">
-                <a href="#"><i class='bx bxl-linkedin'></i></a>
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="#"><i class='bx bxl-twitter'></i></a>
-                <a href="#"><i class='bx bxl-instagram'></i></a>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-text">Gluti</span><span class="logo-accent">sify</span>
+                    </div>
+                    <p>Chuyển đổi doanh nghiệp thông qua các giải pháp outsourcing AI & Big Data thông minh từ Việt Nam.</p>
+                    <div class="social-links">
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#"><i class='bx bxl-facebook'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Dịch Vụ AI & Big Data</h4>
+                    <ul>
+                        <li><a href="#" data-tab="services">Machine Learning Development</a></li>
+                        <li><a href="#" data-tab="services">Big Data Analytics</a></li>
+                        <li><a href="#" data-tab="services">AI Software Development</a></li>
+                        <li><a href="#" data-tab="services">Cloud AI Infrastructure</a></li>
+                        <li><a href="#" data-tab="services">Computer Vision</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Giải Pháp Ngành</h4>
+                    <ul>
+                        <li><a href="#" data-tab="projects">Healthcare & Medical AI</a></li>
+                        <li><a href="#" data-tab="projects">Fintech & Banking</a></li>
+                        <li><a href="#" data-tab="projects">E-commerce & Retail</a></li>
+                        <li><a href="#" data-tab="projects">Manufacturing & IoT</a></li>
+                        <li><a href="#" data-tab="projects">Education & Training</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Hệ</h4>
+                    <ul>
+                        <li><i class='bx bx-map'></i> 12 Chính Kinh, Thanh Xuân, Hà Nội</li>
+                        <li><i class='bx bx-phone'></i> +84 827590543</li>
+                        <li><i class='bx bx-envelope'></i> hello@glutisify.vn</li>
+                        <li><i class='bx bx-globe'></i> www.glutisify.vn</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span class="logo-text">Gluti</span><span class="logo-accent">sify</span>. Bảo lưu mọi quyền. Made with ❤️ in Vietnam</p>
             </div>
         </div>
-
-        <div class="footer-box">
-            <h3>Dịch Vụ AI & Big Data</h3>
-            <li><a href="#">Machine Learning Development</a></li>
-            <li><a href="#">Big Data Analytics</a></li>
-            <li><a href="#">AI Software Development</a></li>
-            <li><a href="#">Cloud AI Infrastructure</a></li>
-            <li><a href="#">Computer Vision</a></li>
-        </div>
-
-        <div class="footer-box">
-            <h3>Giải Pháp Ngành</h3>
-            <li><a href="#">Healthcare & Medical AI</a></li>
-            <li><a href="#">Fintech & Banking</a></li>
-            <li><a href="#">E-commerce & Retail</a></li>
-            <li><a href="#">Manufacturing & IoT</a></li>
-            <li><a href="#">Education & Training</a></li>
-        </div>
-
-        <div class="footer-box contact-info">
-            <h3>Liên Hệ</h3>
-            <span>12 Chính Kinh, Thanh Xuân, Hà Nội</span>
-            <span>+84 827590543</span>
-            <span>hello@glutisify.vn</span>
-            <span>www.glutisify.vn</span>
-        </div>
-    </section>
-
-    <div class="copyright">
-        <p>&#169; 2025 <span>Glutisify</span>. Bảo lưu mọi quyền. Made with ❤️ in Vietnam</p>
-    </div>
+    </footer>
 
     <script src="scripts.js"></script>
 </body>
